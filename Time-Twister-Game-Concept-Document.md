@@ -1,8 +1,8 @@
+![Time Twister Logo](https://i.imgur.com/fGwj5Gzl.png)
+
 Created by Caleb Tietz
 
 Last updated: October 19th, 2023
-
-![Time Twister Logo](https://i.imgur.com/fGwj5Gzl.png)
 
 # Game Overview
 
