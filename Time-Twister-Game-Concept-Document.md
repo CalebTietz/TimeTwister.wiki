@@ -1,5 +1,3 @@
-# Time Twister Game Concept Document
-
 Created by Caleb Tietz
 
 Last updated: October 19th, 2023
